@@ -1,5 +1,3 @@
-# Project Overview
-
 **Group Protocol Stack** is a layered, end-to-end encrypted group-messaging protocol family built on top of [MLS (RFC
 9420)](https://www.rfc-editor.org/rfc/rfc9420).
 
